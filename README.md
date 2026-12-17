@@ -7,7 +7,7 @@
 
 ---
 
-This fork’s course-material snapshot is versioned in [VERSION](VERSION).
+[Fork snapshot v0.1.0](https://github.com/Ayaan-M-Khan/COMP271_Fall26/releases/tag/v0.1.0) · [Version file](VERSION)
 
 ## About this repository
 
@@ -17,7 +17,7 @@ Sakai remains the **authoritative source** for the syllabus, graded assignments,
 
 ## Course info
 
-| | |
+| Item | Details |
 |---|---|
 | **Course** | COMP 271-002: Data Structures I |
 | **Term** | Fall 2026 |
